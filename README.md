@@ -10,7 +10,20 @@ SIAF builds on the models in [*From Seals to Software Agents: The Evolution, Arc
 
 ---
 
+## Video Introduction
+
+<p align="center">
+<a href="https://www.youtube.com/watch?v=jhADah4tK6M">
+<img src="https://img.youtube.com/vi/jhADah4tK6M/maxresdefault.jpg" alt="SIAF Framework Overview" width="800">
+</a>
+<br><sub>▶ <a href="https://www.youtube.com/watch?v=jhADah4tK6M">Watch the SIAF Framework Overview on YouTube</a></sub>
+</p>
+
+---
+
 ## Contents
+
+- [Video Introduction](#video-introduction)
 
 - [Highlights](#highlights)
 - [What is in SIAF Free](#what-is-in-siaf-free)
