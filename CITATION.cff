@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: SAG Identity Architecture Framework (SIAF)
+message: "If you use SIAF in your work, please cite it."
+type: software
+version: "1.0"
+date-released: "2026-12-28"
+url: "https://github.com/SAGBusinessGroup/SIAF"
+repository-code: "https://github.com/SAGBusinessGroup/SIAF"
+license: CC-BY-NC-4.0
+authors:
+  - name: "SAG Business Group"
+    website: "https://www.sagbusinessgroup.com"
+keywords:
+  - identity
+  - access management
+  - IAM
+  - cybersecurity
+  - Zero Trust
+  - architecture patterns
+  - maturity model
+  - Active Directory
+  - Entra ID
+  - identity governance
